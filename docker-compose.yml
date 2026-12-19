@@ -9,7 +9,7 @@ services:
       - ./trino/catalog:/etc/trino/catalog
 
   postgres:
-    image: postgres:latest
+    image: postgres:15
     container_name: postgres
     hostname: postgres
     ports:
